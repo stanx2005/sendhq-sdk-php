@@ -1,0 +1,16 @@
+{
+  "name": "sendhq/sendhq",
+  "description": "Official PHP client for the SendHQ.app API",
+  "license": "MIT",
+  "type": "library",
+  "homepage": "https://sendhq.app/",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "SendHQ\\": "src/"
+    }
+  }
+}
